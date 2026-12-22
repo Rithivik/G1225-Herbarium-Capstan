@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G1225: Herbarium Capstan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="conservatory-viewport">
+    <section class="cabinet" aria-label="G1225 Herbarium Capstan game frame">
+      <header class="hud-bar">
+        <h1 class="hud-title">
+          <span class="title-code">G1225</span>
+          <span class="title-divider" aria-hidden="true"></span>
+          <span class="title-main">Herbarium Capstan</span>
+        </h1>
+
+        <div class="hud-level" aria-live="polite">
+          <span class="level-dot" aria-hidden="true"></span>
+          <span id="level-indicator">Level 1/5</span>
+        </div>
+
+        <button id="restart-btn" class="hud-restart" type="button" title="Restart current level (R)">
+          Restart <span class="key-badge">R</span>
+        </button>
+      </header>
+
+      <div class="canvas-frame">
+        <div class="frame-corner frame-corner-tl" aria-hidden="true"></div>
+        <div class="frame-corner frame-corner-tr" aria-hidden="true"></div>
+        <div class="frame-corner frame-corner-bl" aria-hidden="true"></div>
+        <div class="frame-corner frame-corner-br" aria-hidden="true"></div>
+
+        <div class="emerald-mat">
+          <canvas
+            id="game-canvas"
+            width="960"
+            height="600"
+            aria-label="Top-down view of the botanical conservatory canals, stone walkway, extraction docks, and pressed-flora capstans"
+          ></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
